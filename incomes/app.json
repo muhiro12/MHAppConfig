@@ -22,23 +22,23 @@
           "localizations": {
             "en": {
               "title": "Monthly Plan price change",
-              "body": "We plan to change the price of the Monthly Plan on January 1, 2027."
+              "body": "Starting January 1, 2027, the price of the Monthly Plan will change for new subscriptions. The new price in the United States will be US$2.49 per month. You can check the price for your country or region on the purchase screen.\n\nIf you already subscribe, you’ll keep your current price as long as your subscription stays active."
             },
             "es": {
               "title": "Cambio de precio del plan mensual",
-              "body": "Tenemos previsto cambiar el precio del plan mensual el 1 de enero de 2027."
+              "body": "A partir del 1 de enero de 2027, cambiará el precio del plan mensual para las nuevas suscripciones. En Estados Unidos, el nuevo precio será de 2,49 dólares estadounidenses al mes. Puedes consultar el precio de tu país o región en la pantalla de compra.\n\nSi ya tienes una suscripción, mantendrás tu precio actual mientras siga activa."
             },
             "fr": {
               "title": "Modification du tarif de l’abonnement mensuel",
-              "body": "Nous prévoyons de modifier le tarif de l’abonnement mensuel le 1er janvier 2027."
+              "body": "À compter du 1er janvier 2027, le tarif de l’abonnement mensuel changera pour les nouvelles souscriptions. Aux États-Unis, le nouveau tarif sera de 2,49 dollars américains par mois. Vous pouvez consulter le tarif de votre pays ou région sur l’écran d’achat.\n\nSi vous avez déjà un abonnement, vous conserverez votre tarif actuel tant qu’il restera actif."
             },
             "ja": {
               "title": "月間プランの料金改定について",
-              "body": "2027年1月1日より、月間プランの料金を改定する予定です。"
+              "body": "2027年1月1日より、新たに月間プランをお申し込みいただく際の料金を改定します。米国での新料金は月額2.49米ドルです。各国・地域での料金は、購入画面でご確認いただけます。\n\n現在ご利用中の方は、購読を継続する限り、これまでの料金でご利用いただけます。"
             },
             "zh-Hans": {
               "title": "月度订阅价格调整",
-              "body": "我们计划自2027年1月1日起调整月度订阅价格。"
+              "body": "自2027年1月1日起，新订阅月度方案的价格将有所调整。美国地区的新价格为每月2.49美元。你可以在购买页面查看所在国家或地区的价格。\n\n如果你已经订阅，只要持续订阅，即可保留当前价格。"
             }
           }
         },
