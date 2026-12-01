@@ -18,23 +18,23 @@
           "localizations": {
             "en": {
               "title": "Monthly plan price change",
-              "body": "We’re updating the price of the monthly plan for new subscribers. The new US price will be $2.49 per month. You can check the price for your country or region on the purchase screen before subscribing.\n\nIf you already subscribe to the monthly plan, you’ll keep your current price."
+              "body": "Starting January 1, 2027, the price of the monthly plan will change for new subscribers. The new US price will be $2.49 per month. You can check the price for your country or region on the purchase screen before subscribing.\n\nIf you already subscribe to the monthly plan, you’ll keep your current price."
             },
             "ja": {
               "title": "月額プランの価格改定について",
-              "body": "新しく月額プランに登録する方の料金を改定します。改定後の米国での料金は月額2.49ドルです。各国・地域での料金は、登録前に購入画面でご確認いただけます。\n\nすでに月額プランをご利用の方は、引き続き現在の料金でご利用いただけます。"
+              "body": "2027年1月1日から、新しく月額プランに登録する方の料金を改定します。改定後の米国での料金は月額2.49ドルです。各国・地域での料金は、登録前に購入画面でご確認いただけます。\n\nすでに月額プランをご利用の方は、引き続き現在の料金でご利用いただけます。"
             },
             "es": {
               "title": "Cambio de precio del plan mensual",
-              "body": "Vamos a cambiar el precio del plan mensual para las nuevas suscripciones. En Estados Unidos, el nuevo precio será de 2,49 dólares al mes. Antes de suscribirte, podrás consultar el precio de tu país o región en la pantalla de compra.\n\nSi ya tienes una suscripción mensual, conservarás tu precio actual."
+              "body": "A partir del 1 de enero de 2027, cambiará el precio del plan mensual para las nuevas suscripciones. En Estados Unidos, el nuevo precio será de 2,49 dólares al mes. Antes de suscribirte, podrás consultar el precio de tu país o región en la pantalla de compra.\n\nSi ya tienes una suscripción mensual, conservarás tu precio actual."
             },
             "fr": {
               "title": "Modification du tarif de l’abonnement mensuel",
-              "body": "Le tarif de l’abonnement mensuel va changer pour les nouveaux abonnés. Aux États-Unis, le nouveau tarif sera de 2,49 dollars par mois. Vous pourrez consulter le tarif de votre pays ou région sur l’écran d’achat avant de vous abonner.\n\nSi vous avez déjà un abonnement mensuel, vous conserverez votre tarif actuel."
+              "body": "À compter du 1er janvier 2027, le tarif de l’abonnement mensuel changera pour les nouveaux abonnés. Aux États-Unis, le nouveau tarif sera de 2,49 dollars par mois. Vous pourrez consulter le tarif de votre pays ou région sur l’écran d’achat avant de vous abonner.\n\nSi vous avez déjà un abonnement mensuel, vous conserverez votre tarif actuel."
             },
             "zh-Hans": {
               "title": "月度订阅价格调整说明",
-              "body": "我们将调整新用户的月度订阅价格。调整后，美国的价格为每月 2.49 美元。订阅前，你可以在购买页面查看你所在国家或地区的价格。\n\n如果你已订阅月度方案，将继续按当前价格付费。"
+              "body": "自 2027 年 1 月 1 日起，我们将调整新用户的月度订阅价格。调整后，美国的价格为每月 2.49 美元。订阅前，你可以在购买页面查看你所在国家或地区的价格。\n\n如果你已订阅月度方案，将继续按当前价格付费。"
             }
           }
         }
