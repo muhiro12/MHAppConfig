@@ -33,6 +33,23 @@ Stally uses App Store ID `6760996986`; its initial revision has no active
 minimum or scheduled requirement while its first public release is being
 prepared.
 
+## Shared house ads
+
+[house-ads.json](house-ads.json) is a separate catalog for all participating
+apps. Its release URL is
+`https://raw.githubusercontent.com/muhiro12/MHAppConfig/main/house-ads.json`.
+Adoption is per app. Changing the catalog does not change any update policy.
+
+Each item supplies a name, positive numeric App Store ID, SF Symbol, host
+platforms, action and localized messages. Keep translations for en, ja, es,
+fr and zh-Hans. The default language must be present. An `open` item promotes
+a different app. A `share` item only appears in the app with that ID, on the
+listed host platforms, to suggest another edition. Use optional ISO 8601 UTC
+`startsAt` (inclusive) and `endsAt` (exclusive) for a limited campaign.
+The client builds App Store links from IDs. Keep all external destinations
+and reporting controls out of the feed. Check availability before enabling
+a new product. Use an empty items array to withdraw all offers.
+
 ## Publishing
 
 The live Incomes configuration is available without authentication at this
@@ -93,13 +110,13 @@ git diff --check
 ```
 
 The first command obtains the pinned public MHPlatform source and builds only
-its configuration, update, and announcement modules with Apple's compiler. It adds no app-side
+its configuration, update and announcement modules plus the catalog decoder with Apple's compiler. It adds no app-side
 configuration or dependency. An existing clean checkout at the pinned revision
 can be used offline with `MHPLATFORM_CHECKOUT=/path/to/MHPlatform`.
 The generated checkout, modules, and executable remain in ignored `.build/`.
 
 The validator uses the same decoder and immutable-revision comparison as the
-package's runtime. It checks every `*/app.json` and compares it with readable
+package's runtime. It validates the shared catalog and checks every `*/app.json` and compares it with readable
 policy in the destination branch's first-parent history. The historical check
 accepts a missing update feature version as version 1 only in prior objects. It rejects invalid
 requirements, unsupported format versions, identity changes, endpoint deletion,

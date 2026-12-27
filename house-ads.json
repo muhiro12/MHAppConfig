@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "defaultLanguage": "en",
+  "items": [
+    {
+      "name": "Incomes",
+      "appStoreID": 1584472982,
+      "systemImage": "chart.bar",
+      "platforms": [
+        "iOS",
+        "macOS"
+      ],
+      "action": "open",
+      "localizations": {
+        "en": "Keep track of your income and expenses.",
+        "es": "Lleva un registro de tus ingresos y gastos.",
+        "fr": "Suivez vos revenus et vos dépenses.",
+        "ja": "毎日の収入と支出を記録できます。",
+        "zh-Hans": "记录日常收入和支出。"
+      }
+    },
+    {
+      "name": "Cookle",
+      "appStoreID": 6483363226,
+      "systemImage": "fork.knife",
+      "platforms": [
+        "iOS",
+        "macOS"
+      ],
+      "action": "open",
+      "localizations": {
+        "en": "Save recipes and keep a diary of what you cook.",
+        "es": "Guarda recetas y lleva un diario de lo que cocinas.",
+        "fr": "Enregistrez vos recettes et tenez un journal de vos plats.",
+        "ja": "レシピを保存して、作った料理を日記に残せます。",
+        "zh-Hans": "保存食谱，用日记记录做过的菜。"
+      }
+    },
+    {
+      "name": "Stally",
+      "appStoreID": 6760996986,
+      "systemImage": "macbook",
+      "platforms": [
+        "iOS"
+      ],
+      "action": "share",
+      "localizations": {
+        "en": "Use Stally on Mac with your favorite MCP client.",
+        "es": "Usa Stally en el Mac con tu cliente MCP favorito.",
+        "fr": "Utilisez Stally sur Mac avec votre client MCP préféré.",
+        "ja": "Mac版のStallyは、お使いのMCPクライアントから操作できます。",
+        "zh-Hans": "在 Mac 上通过常用的 MCP 客户端使用 Stally。"
+      }
+    },
+    {
+      "name": "Stally",
+      "appStoreID": 6760996986,
+      "systemImage": "iphone",
+      "platforms": [
+        "macOS"
+      ],
+      "action": "share",
+      "localizations": {
+        "en": "Record a Mark on the go with Stally for iPhone.",
+        "es": "Registra una marca estés donde estés con Stally para iPhone.",
+        "fr": "Ajoutez une marque en déplacement avec Stally pour iPhone.",
+        "ja": "iPhone版のStallyなら、外出先でもマークを記録できます。",
+        "zh-Hans": "使用 iPhone 版 Stally，随时随地添加标记。"
+      }
+    }
+  ]
+}

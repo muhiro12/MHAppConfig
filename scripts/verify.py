@@ -64,6 +64,14 @@ def verify(validator, base, candidate):
     with tempfile.TemporaryDirectory(prefix="mhappconfig-") as directory:
         current = Path(directory, "candidate.json")
         previous = Path(directory, "previous.json")
+        catalog = "house-ads.json"
+        current.write_bytes(contents(candidate, catalog))
+        result = subprocess.run(
+            [validator, "--house-ads", str(current)], capture_output=True, text=True, check=False
+        )
+        if result.returncode:
+            raise ValueError(catalog + ": " + result.stderr.strip())
+        print(catalog + ": " + result.stdout.strip(), flush=True)
         for path in sorted(current_paths):
             current.write_bytes(contents(candidate, path))
             result = run_validator(validator, current)

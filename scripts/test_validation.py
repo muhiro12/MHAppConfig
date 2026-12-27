@@ -27,6 +27,8 @@ class ValidationTests(unittest.TestCase):
             "features": {"remoteUpdate": {"schemaVersion": 1, "revision": 2, "requirement": None}},
         }
         self.write(self.policy)
+        self.catalog = self.root / "house-ads.json"
+        self.catalog.write_text(json.dumps({"schemaVersion": 1, "defaultLanguage": "en", "items": []}))
         self.base = self.save()
 
     def git(self, *arguments):
@@ -47,6 +49,15 @@ class ValidationTests(unittest.TestCase):
         if candidate:
             arguments += ["--candidate", candidate]
         return subprocess.run(arguments, cwd=self.root, capture_output=True, text=True, check=False)
+
+    def test_shared_catalog_is_checked_in_the_candidate(self):
+        self.catalog.write_text('{"schemaVersion": 2, "defaultLanguage": "en", "items": []}')
+        invalid = self.save()
+        self.catalog.write_text('{"schemaVersion": 1, "defaultLanguage": "en", "items": []}')
+        self.assertNotEqual(self.verify(invalid).returncode, 0)
+        self.assertEqual(self.verify().returncode, 0)
+        self.catalog.unlink()
+        self.assertNotEqual(self.verify().returncode, 0)
 
     def test_unchanged_policy_and_sibling_edits_are_accepted(self):
         self.policy["features"]["futureFeature"] = {"value": 1}
